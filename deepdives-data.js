@@ -1,5 +1,5 @@
 window.DEEPDIVES_DATA = {
-  "updatedAt": "2026-10-27T18:04:26.612Z",
+  "updatedAt": "2026-12-09T15:22:38.632Z",
   "sourceUrl": "https://view.monday.com/18422413776-807b632953d4194954ade5ac45ec89e7?r=use1&is_sharable_link=true",
   "zoom": {
     "slots": {
@@ -8,6 +8,21 @@ window.DEEPDIVES_DATA = {
     }
   },
   "sessions": [
+    {
+      "id": "13752301693",
+      "title": "Signing Drivers in the Wallet Gateway",
+      "speaker": "Pawel Stepien",
+      "role": "",
+      "company": "Digital Asset",
+      "group": "Coming Soon",
+      "date": "2027-01-19",
+      "day": "Tuesday",
+      "time": "10am ET",
+      "zoomSlot": "10am ET",
+      "presentationUrl": "",
+      "recordingUrl": "",
+      "valid": true
+    },
     {
       "id": "12553884475",
       "title": "Splice Automation",
