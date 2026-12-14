@@ -1,5 +1,5 @@
 window.DEEPDIVES_DATA = {
-  "updatedAt": "2026-12-09T15:22:38.632Z",
+  "updatedAt": "2026-12-14T14:29:11.649Z",
   "sourceUrl": "https://view.monday.com/18422413776-807b632953d4194954ade5ac45ec89e7?r=use1&is_sharable_link=true",
   "zoom": {
     "slots": {
@@ -8,6 +8,21 @@ window.DEEPDIVES_DATA = {
     }
   },
   "sessions": [
+    {
+      "id": "13784943969",
+      "title": "Title TBD",
+      "speaker": "Oliver Seeliger",
+      "role": "",
+      "company": "Digital Asset",
+      "group": "Coming Soon",
+      "date": "2027-01-12",
+      "day": "Tuesday",
+      "time": "10am ET",
+      "zoomSlot": "10am ET",
+      "presentationUrl": "",
+      "recordingUrl": "",
+      "valid": true
+    },
     {
       "id": "13752301693",
       "title": "Signing Drivers in the Wallet Gateway",
